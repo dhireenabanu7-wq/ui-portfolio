@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Dudekula Dhireena Banu</title>
+  <meta name="description" content="Personal portfolio of Dudekula Dhireena Banu, an Aspiring Software Developer.">
+  
+  <!-- Google Fonts: Poppins for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessibility: Skip to Content link -->
+  <a href="#main-content" class="skip-to-content">Skip to Content</a>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#home">Dudekula Dhireena Banu</a>
+      </div>
+      
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="highlight">Dudekula Dhireena Banu</span></h1>
+          <h2>Aspiring Software Developer</h2>
+          <p>I build elegant, responsive, and user-friendly web applications.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <!-- Link to resume placeholder -->
+            <a href="assets/resume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Download Resume</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/profile.jpg" alt="Dudekula Dhireena Banu">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <p>
+            I am a passionate technology enthusiast with a keen interest in problem-solving and software development. 
+            Throughout my academic journey and personal projects, I have developed a strong foundation in programming and web technologies. 
+            I thrive in collaborative environments and am constantly eager to learn new tools and frameworks to build meaningful, accessible applications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects bg-alt">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+          
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <img src="assets/e-voting.png" alt="E-Voting Portal Preview" loading="lazy">
+            <div class="project-info">
+              <h3>E-Voting Portal</h3>
+              <p>Simulation of an EVM and VVPAT system ensuring secure, reliable digital voting experiences.</p>
+              <div class="tags">
+                <span>HTML/CSS</span><span>JavaScript</span><span>Backend logic</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/yourusername" class="btn btn-small btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <img src="assets/safecypher.png" alt="SafeCypher Preview" loading="lazy">
+            <div class="project-info">
+              <h3>SafeCypher</h3>
+              <p>A sophisticated threat detection system intended to filter out fraudulent messaging campaigns quickly.</p>
+              <div class="tags">
+                <span>Python</span><span>Machine Learning</span><span>Data Analysis</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/yourusername" class="btn btn-small btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <img src="assets/pharmaguard.png" alt="PharmaGuard Preview" loading="lazy">
+            <div class="project-info">
+              <h3>PharmaGuard</h3>
+              <p>An AI-powered drug risk prediction platform aimed at improving medicinal safety testing and awareness.</p>
+              <div class="tags">
+                <span>React</span><span>Node.js</span><span>AI</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/yourusername" class="btn btn-small btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 4 -->
+          <article class="project-card">
+            <img src="assets/portfolio.png" alt="Portfolio Website Preview" loading="lazy">
+            <div class="project-info">
+              <h3>Portfolio Website</h3>
+              <p>A fully responsive personal branding and project showcase platform built with vanilla web technologies.</p>
+              <div class="tags">
+                <span>HTML5</span><span>CSS3</span><span>Vanilla JS</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn btn-small" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/yourusername" class="btn btn-small btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          
+          <div class="skill-category">
+            <h3>Programming Languages</h3>
+            <ul>
+              <li>C</li>
+              <li>C++</li>
+              <li>Java</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Web Technologies</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3 (Flexbox/Grid)</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Concepts</h3>
+            <ul>
+              <li>Object-Oriented Programming (OOP)</li>
+              <li>Database Management (DBMS)</li>
+              <li>Problem Solving & Data Structures</li>
+            </ul>
+          </div>
+
+          <div class="skill-category">
+            <h3>Tools & Version Control</h3>
+            <ul>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact bg-alt">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-intro">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+        
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="John Doe">
+            <span class="error-message" id="name-error">Please enter your name.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="john@example.com">
+            <span class="error-message" id="email-error">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+            <span class="error-message" id="message-error">Please enter your message.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+          
+          <!-- Success Message Element -->
+          <div class="form-success" id="form-success">
+            Thank you! Your message has been simulated successfully.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-content">
+      <div class="social-links">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:your.email@example.com" aria-label="Email">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> Dudekula Dhireena Banu. Built from scratch.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript file -->
+  <script src="scripts.js" defer></script>
+</body>
+</html>
